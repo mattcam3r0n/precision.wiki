@@ -20,4 +20,4 @@ Some of the features supported by Precision are:
 
 See something that's missing? Let us know!
 
-Remember, you can’t have Military without precision.
+Remember, you can’t have Military without Precision.
