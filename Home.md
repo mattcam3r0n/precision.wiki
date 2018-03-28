@@ -18,6 +18,8 @@ Some of the features supported by Precision are:
 * Just want to use the first strain of march? No problem. Create a "clip" and easily re-use it in future drills.
 * Share drills with other Precision users, if you choose
 
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+
 See something that's missing? Let us know!
 
 Remember, you can’t have Military without Precision.
